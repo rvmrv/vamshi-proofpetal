@@ -27,3 +27,7 @@ The local issuer is simulated. A matching digest alone cannot verify a real issu
 ## Practical walkthrough
 
 Issue the sample, edit one letter and verify. Restore the original and revoke it. File contents stay on this device. Verification checks the exact bytes against the current local registry. It cannot establish a real issuer’s identity. Export the event log as JSON before resetting the session.
+
+## Continuous checks
+
+[Verification runs](https://github.com/rvmrv/vamshi-proofpetal/actions/workflows/verify.yml) test this repository on changes and check the public deployment daily.
