@@ -1,0 +1,1 @@
+export const catalog=[["cert-check","CertCheck","Certificate verification","Issue a certificate from a file or sample text, check its fingerprint and revoke it.","The local issuer is simulated. A matching digest alone cannot verify a real issuer."]];
