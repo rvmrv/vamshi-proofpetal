@@ -23,3 +23,7 @@ Open http://127.0.0.1:8080. Tests rebuild the client. Deploy dist as a static si
 ## Scope
 
 The local issuer is simulated. A matching digest alone cannot verify a real issuer. Roles are simulated, with no wallet or external network. State clears on reload. Use sample data only. Independent AI-assisted portfolio work without a third-party audit. Do not use for real funds or protected records.
+
+## Practical walkthrough
+
+Issue the sample, edit one letter and verify. Restore the original and revoke it. File contents stay on this device. Verification checks the exact bytes against the current local registry. It cannot establish a real issuer’s identity. Export the event log as JSON before resetting the session.
